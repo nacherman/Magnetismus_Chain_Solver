@@ -1,0 +1,55 @@
+# ── Python ────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# ── Virtual envs ──────────────────────────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+
+# ── PyInstaller / build artefacts ─────────────────────────────────────
+build/
+dist/*
+!dist/MagnetismusChainSolver.exe
+release/
+output/
+*.egg-info/
+
+# ── Editor / OS ───────────────────────────────────────────────────────
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+
+# ── Caches ────────────────────────────────────────────────────────────
+.pytest_cache/
+.coverage
+.mypy_cache/
+htmlcov/
+
+# ── Doc-asset generators ──────────────────────────────────────────────
+# The rendered images (docs/*.png, docs/*.svg) ARE committed because the
+# README references them. The scripts that produce them stay local —
+# they only exist to regenerate the figures and pull in heavy
+# dependencies (matplotlib, schemdraw, numpy).
+docs/generate_*.py
+
+# ── Reference / development material (added later) ────────────────────
+*.pdf
+Refrentzmaterial/
+_dev/
+CLAUDE.md
+**/ChatGPT Image*
+**/ChatGPT-Image*
+
+# ── Dev-only: tests, icon generators (not used at runtime) ──────────
+tests/
+test_*.py
+*_test.py
+conftest.py
+make_*icon*.py

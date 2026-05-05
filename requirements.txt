@@ -1,0 +1,8 @@
+# Magnetismus Chain Solver — Laufzeit-Abhängigkeiten
+# Identisch zur Schwester-App ``Magnetismus_Rechner`` (geteilt: Solver,
+# Formeldatenbank, LaTeX-Render). Versions-Untergrenzen entsprechen der
+# minimal getesteten Kombination unter Python 3.10.
+PyQt6>=6.5
+sympy>=1.12
+matplotlib>=3.7
+rapidfuzz>=3.0
